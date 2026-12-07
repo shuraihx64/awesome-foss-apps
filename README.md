@@ -364,6 +364,7 @@ Every entry follows a consistent structure: **`[App Name](link) - Concise descri
 - [Cline](https://cline.bot/) - Autonomous coding agent right inside your IDE capable of creating/editing files and running terminal commands. `Apache-2.0` `Windows, macOS, Linux`
 - [Aider](https://aider.chat/) - AI pair programming directly in your terminal that edits code in your local Git repository. `Apache-2.0` `CLI, Cross-Platform`
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for AI software development agents that write code, run commands, and browse the web. `MIT` `Self-Hosted, Web`
+- [Orkas](https://orkas.ai/?source=gh_shuraifoss) - Local-first desktop workspace for coordinating software development and other project work across AI agents. `MIT` `Windows, macOS`
 - [Tabby](https://tabby.tabbyml.com/) - Self-hosted AI coding assistant offering an open-source alternative to GitHub Copilot. `Apache-2.0` `Self-Hosted, Cross-Platform`
 - [Dify](https://dify.ai/) - Open-source LLM app development platform combining agent workflows, RAG pipelines, and model management. `Apache-2.0` `Self-Hosted, Web`
 - [Flowise](https://flowiseai.com/) - Drag-and-drop visual UI to build customized LLM orchestration flows and AI agents. `Apache-2.0` `Self-Hosted, Web`
