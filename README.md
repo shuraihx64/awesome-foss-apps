@@ -393,6 +393,7 @@ Every entry follows a consistent structure: **`[App Name](link) - Concise descri
 - [Lawnchair](https://lawnchair.app/) - Customizable open-source Android home screen launcher bringing Pixel features to any device. `Apache-2.0` `Android`
 - [HeliBoard](https://github.com/Helium314/HeliBoard) - Privacy-conscious, customizable open-source keyboard based on AOSP with zero internet permission. `GPL-3.0` `Android`
 - [KDE Connect](https://kdeconnect.kde.org/) - Multi-platform tool enabling seamless clipboard sync, file sharing, notifications, and remote input between phone and PC. `GPL-2.0` `Android, iOS, Linux, Windows, macOS`
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based chatbot for Android (explicitly no AI/LLM) that learns words, slang and regional dialects, researches in chat and mounts replies with Markov chains. `MIT` `Android`
 
 ### Personal Finance & Business Tools
 - [Actual Budget](https://actualbudget.org/) - Local-first, super-fast personal finance and envelope budgeting app with optional self-hosted sync. `MIT` `Self-Hosted, Web, Desktop`
