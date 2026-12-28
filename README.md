@@ -163,6 +163,7 @@ Every entry follows a consistent structure: **`[App Name](link) - Concise descri
 ### Task Management, Wikis & Project Tracking
 - [Vikunja](https://vikunja.io/) - Open-source self-hosted to-do app with list, Gantt, table, and Kanban views. `AGPL-3.0` `Self-Hosted, Web, Desktop, Mobile`
 - [Super Productivity](https://super-productivity.com/) - To-do list and time tracker built for programmers and knowledge workers with Git/Jira sync. `MIT` `Windows, macOS, Linux, Android`
+- [Pin](https://github.com/Sonnik73/Pin) - Offline planner with recurring tasks, habits, a focus timer, and Markdown export. `GPL-3.0` `Windows, Android`
 - [Tasks.org](https://tasks.org/) - Privacy-friendly Android task manager supporting CalDAV, WebDAV, and EteSync. `GPL-3.0` `Android`
 - [Outline](https://www.getoutline.com/) - Fast, collaborative team wiki and knowledge base with clean Markdown editing. `BSL-1.1` `Self-Hosted, Web`
 - [BookStack](https://www.bookstackapp.com/) - Simple, self-hosted documentation platform organized like a book with shelves, chapters, and pages. `MIT` `Self-Hosted, Web`
