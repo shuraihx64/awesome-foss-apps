@@ -413,6 +413,7 @@ Every entry follows a consistent structure: **`[App Name](link) - Concise descri
 - [BleachBit](https://www.bleachbit.org/) - Free disk space cleaner and privacy manager that shreds files and clears application caches. `GPL-3.0` `Windows, Linux`
 - [btop](https://github.com/aristocratos/btop) - Resource monitor displaying processor, memory, disks, network, and processes in a sleek terminal UI. `Apache-2.0` `CLI, Linux, macOS, Windows`
 - [Ventoy](https://www.ventoy.net/) - Open-source tool to create bootable USB drives simply by copying ISO/WIM/IMG files directly onto the drive. `GPL-3.0` `Windows, Linux`
+- [Papack](https://github.com/SSStingg/Papack) - Free, open-source macOS app that migrates apps with their data to an external drive, plus one-click cleanup, 14 languages. `GPL-3.0` `macOS`
 
 ---
 
